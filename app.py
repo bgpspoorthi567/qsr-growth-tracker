@@ -9,12 +9,14 @@ st.set_page_config(
     page_icon="🍽️",
     layout="wide",
 )
-st.set_page_config(
-    # Simple Private Preview Gate
+
+# --- Simple Private Preview Gate ---
 if "authenticated" not in st.session_state:
     st.session_state["authenticated"] = False
+
 if not st.session_state["authenticated"]:
-    code = st.text_input("Enter reviewer passcode to view QSR Growth Intelligence Tracker:", type="password")
+    st.title("QSR Growth Intelligence Tracker")
+    code = st.text_input("Enter reviewer passcode to view this private prototype:", type="password")
     if st.button("Unlock"):
         if code == "volopay2026":
             st.session_state["authenticated"] = True
@@ -22,7 +24,6 @@ if not st.session_state["authenticated"]:
         else:
             st.error("Incorrect passcode.")
     st.stop()
-
 
 # Initialize local SQLite database and seed verified data if empty
 db.init_db()
