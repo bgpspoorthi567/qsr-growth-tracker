@@ -1,6 +1,6 @@
 # Volopay India — QSR Growth Intelligence Tracker
 
-[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://qsr-growth-tracker-vinni0806.streamlit.app/)
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://qsr-growth-tracker-vinni0806.streamlit.app/)(pass:volopay2026)
 
 **Live Application:** [https://qsr-growth-tracker-vinni0806.streamlit.app/](https://qsr-growth-tracker-vinni0806.streamlit.app/)
 
